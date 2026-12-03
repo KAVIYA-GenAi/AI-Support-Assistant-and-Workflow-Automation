@@ -1,0 +1,17 @@
+.venv
+venv
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+.coverage
+*.db
+*.sqlite3
+README.md
+tests
